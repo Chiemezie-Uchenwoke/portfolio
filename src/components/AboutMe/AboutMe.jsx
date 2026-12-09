@@ -23,7 +23,7 @@ const AboutMe = () => {
                 </h4>
 
                 <p className="text-white-shade/60 text-sm">
-                    Fullstack Developer building production-ready applications that solve real business problems.
+                    Fullstack Software Engineer building production-ready applications that solve real business problems.
                 </p>
 
                 <a 
@@ -43,13 +43,13 @@ const AboutMe = () => {
                 <div className="text-white-shade/60 text-sm min-[900px]:text-base flex flex-col gap-5">
                     {/* Who I Am */}
                     <p className="leading-7">
-                        I'm Chiemezie Uchenwoke, a <span className="text-white-shade font-semibold">Fullstack Developer</span> who builds scalable and user-focused web applications that people actually use. I design and develop complete solutions from user interface to database, handling authentication, APIs, and deployment.
+                        I'm Chiemezie Uchenwoke, a <span className="text-white-shade font-semibold">Fullstack Software Engineer</span> who builds practical, user-focused web applications that solve real business problems. I work across the stack, from building responsive interfaces with React to designing backend services, REST APIs, and database structures.
                     </p>
 
                     {/* Recent Achievement */}
                     <div className="bg-pri-blue/10 border border-pri-blue/30 rounded-lg p-4">
                         <p className="text-white-shade/80 leading-7">
-                            <span className="text-pri-blue font-semibold">Recent Project:</span> Built and delivered <span className="font-semibold">MekRecords</span>, a complete inventory management system currently serving a retail business. The system replaced manual paper records with real-time digital tracking for sales, inventory, and reporting.
+                            <span className="text-pri-blue font-semibold">Recent Project:</span> Built and delivered <span className="font-semibold">MekRecords</span>, an inventory and sales management system for a retail business. The application replaced manual record-keeping with a digital system for managing sales, inventory, and business operations.
                         </p>
                     </div>
 
@@ -74,16 +74,14 @@ const AboutMe = () => {
                         <h3 className="text-white-shade font-semibold mb-3">My Approach:</h3>
                         <div className="space-y-3">
                             <p className="leading-7">
-                                <span className="text-white-shade">Security First:</span> I implement proper authentication (JWT with refresh tokens), role-based access control, and encrypted password storage in every 
-                                project requiring user management.
+                                <span className="text-white-shade">Security First:</span> I implement authentication using JWT, refresh tokens, role-based access control, and secure password hashing with Bcrypt in applications requiring user management.
                             </p>
                             <p className="leading-7">
                                 <span className="text-white-shade">User-Centered Design:</span> I build interfaces that work 
                                 on any device, with clear navigation, and responsive layouts.
                             </p>
                             <p className="leading-7">
-                                <span className="text-white-shade">Real-World Solutions:</span> I focus on creating features 
-                                that solve actual business problems, not just showcasing technical skills.
+                                <span className="text-white-shade">Real-World Solutions:</span> I focus on understanding business requirements and translating them into practical software solutions.
                             </p>
                         </div>
                     </div>
@@ -92,19 +90,13 @@ const AboutMe = () => {
                     <div>
                         <h3 className="text-white-shade font-semibold mb-3">Beyond Coding:</h3>
                         <p className="leading-7">
-                            I'm also a <span className="text-white-shade">technical instructor</span>. I teach fullstack development at Turing Tech LLC, where I've trained over 50 students across multiple cohorts. Teaching has made me better at explaining complex concepts in simple terms which helps when working with clients or team members.
+                            I'm also a <span className="text-white-shade">technical instructor</span> at Turing Tech LLC, where I've trained over 135 students in software development and mentored junior developers. Teaching has strengthened my ability to explain complex technical concepts clearly, collaborate with others, and approach problems systematically.
                         </p>
                     </div>
 
-                    {/* Currently Learning */}
-                    <p className="leading-7">
-                        I'm actively learning automated testing (Jest), containerization (Docker), and cloud infrastructure (AWS) to further strengthen my deployment and DevOps capabilities.
-                    </p>
-
                     {/* Goal */}
                     <p className="leading-7">
-                        I'm seeking opportunities to work on challenging projects with collaborative teams where I can 
-                        contribute my fullstack expertise while continuing to grow as a developer.
+                        I'm interested in opportunities to work with collaborative engineering teams, contribute to meaningful products, solve challenging technical problems, and continue growing as a Fullstack Software Engineer.
                     </p>
                 </div>
 
